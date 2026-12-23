@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 08d9865 cse122-2551271174 — fix(ex20): thay font Georgia bang font serif ho tro day du tieng Viet (23 Dec 2026 13:43 GMT+7). ec186b1 cse122-2551271174 — fix(ex19): thay font Georgia bang Times New Roman de hien thi dung dau tieng Viet (23 Dec 2026 13:43 GMT+7). fb7ffb8 cse122-2551271174 — fix(ex18): thay font Georgia bang Times New Roman de hien thi dung dau tieng Viet (23 Dec 2026 13:43 GMT+7). 9e2a39a cse122-2551271174 — style(ex24): ho tro prefers-reduced-motion cho the bang gia (23 Dec 2026 13:28 GMT+7). 19dc28a cse122-2551271174 — style(ex23): ho tro prefers-reduced-motion cho hieu ung hover zoom (23 Dec 2026 13:28 GMT+7). 7ea3305 cse122-2551271174 — style(ex22): ho tro prefers-reduced-motion cho chuyen doi giao dien (23 Dec 2026 13:28 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 08d9865 cse122-2551271174 / main — fix(ex20): thay font Georgia bang font serif ho tro day du tieng Viet (23 Dec 2026 13:43 GMT+7). ec186b1 cse122-2551271174 / main — fix(ex19): thay font Georgia bang Times New Roman de hien thi dung da… (23 Dec 2026 13:43 GMT+7). fb7ffb8 cse122-2551271174 / main — fix(ex18): thay font Georgia bang Times New Roman de hien thi dung da… (23 Dec 2026 13:43 GMT+7). 19dc28a cse122-2551271174 / main — style(ex23): ho tro prefers-reduced-motion cho hieu ung hover zoom (23 Dec 2026 13:28 GMT+7). 7ea3305 cse122-2551271174 / main — style(ex22): ho tro prefers-reduced-motion cho chuyen doi giao dien (23 Dec 2026 13:28 GMT+7). 9e2a39a cse122-2551271174 / main — style(ex24): ho tro prefers-reduced-motion cho the bang gia (23 Dec 2026 13:28 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,20 +18,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Sample data — Commits 1,717, PRs 94, Issues 37, Stars 186, Repos 24. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Sample data — Repository bytes · all owned public repos, including forks — TypeScript 43%, JavaScript 24%, Python 14%, CSS 11%, HTML 8%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 62, PRs 4, Issues 0, Stars 0, Repos 2. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — JavaScript 55%, CSS 23%, HTML 22%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Sample data — Coding rhythm — Sample data. Peak weekday: Wed (372). Peak month: Aug (242). Commit hour chart uses 0 public commits in Asia/Ho_Chi_Minh; peak hour 00:00 with 0 (0% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 11/368d · Avg 6.3/day. Peak weekday: Tue (35). Peak month: Dec (63). Commit hour chart uses 61 public commits in Asia/Ho_Chi_Minh; peak hour 22:00 with 21 (36% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Sample data — Open source and PR spotlight — 0 public pull requests across no repositories. "></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg"><img width="100%" src="profile/cards/spotlight-light.svg" alt="Open source and PR spotlight — 4 public pull requests across atusn2712/cse122-securelearn-team24. atusn2712/cse122-securelearn-team24 #8 docs: add 10 admin and shared reference demo mockups (TASK-SV3-MOCK) (merged). atusn2712/cse122-securelearn-team24 #7 docs: add awareness quiz reference demo mockups (TASK-SV3-QUIZ) (merged). atusn2712/cse122-securelearn-team24 #3 docs: design dossier – 24 wireframe screens, figma link and component/states guides (merged). atusn2712/cse122-securelearn-team24 #2 docs: add component guide and state matrix (merged)"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Sample data — Contributions 2,094 (Jan 1 – Dec 31, 2025). Current streak 9d (Dec 23 – Dec 31, 2025). Longest streak 28d (Aug 12 – Sep 8, 2025)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 69 (Dec 21, 2025 – Dec 23, 2026). Current streak 2d (Dec 22 – Dec 23, 2026). Longest streak 2d (Nov 24 – Nov 25, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vanliinh/cse122-2551271174"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="99%" src="profile/cards/project-1-light.svg" alt="cse122-2551271174 (WEB LABS) — 24 hands-on HTML5, CSS3 &amp; vanilla JavaScript exercises covering layouts, DOM, and interactive UI. Role: Author &amp; Student. Stack: HTML5, CSS3, JavaScript. Status: 24 labs completed."></picture></a><br>
+  <a href="https://github.com/vanliinh/cse122-2551271174"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="99%" src="profile/cards/project-1-light.svg" alt="cse122-2551271174 (WEB LABS) — 24 hands-on HTML5, CSS3 &amp; vanilla JavaScript exercises covering layouts, DOM, and interactive UI. Role: Author &amp; Student. Stack: HTML5, CSS3, JavaScript. Status: 24 labs completed. Stars: 0, pushed 2026-12-23."></picture></a><br>
   <a href="https://github.com/vanliinh/cse122-2551271174"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-1-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-1-action-1-light.svg" alt="cse122-2551271174 — GitHub"></picture></a><a href="https://github.com/vanliinh/cse122-2551271174#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-2-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-1-action-2-light.svg" alt="cse122-2551271174 — Docs"></picture></a>
 </p>
 
