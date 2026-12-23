@@ -1,0 +1,52 @@
+{
+  "username": "vanliinh",
+  "name": "VANLINH",
+  "role": "CS Student · Learning Web & C++",
+  "location": "Vietnam",
+  "os": "Windows · VS Code",
+  "portfolio": "https://github.com/vanliinh",
+  "timeZone": "Asia/Ho_Chi_Minh",
+  "stack": ["HTML5", "CSS", "JavaScript", "C++", "Git", "GitHub"],
+  "vibe": {
+    "tagline": "fresh green, clean code, learning something new every day.",
+    "items": [
+      { "label": "HOME", "value": "Vietnam · UTC+7" },
+      { "label": "DAILY OS", "value": "Windows · VS Code" },
+      { "label": "FLOW", "value": "Learning & building daily" },
+      { "label": "SWEET SPOT", "value": "Web UI & fundamentals" }
+    ]
+  },
+  "mindset": [
+    "Start small, ship often, keep learning",
+    "Write clean & readable code from day one",
+    "Break problems down step by step",
+    "Stay curious and enjoy the journey"
+  ],
+  "projects": [
+    {
+      "name": "cse122-2551271174",
+      "badge": "WEB LABS",
+      "logo": "cse122-web.png",
+      "description": "24 hands-on HTML5, CSS3 & vanilla JavaScript exercises covering layouts, DOM, and interactive UI.",
+      "role": "Author & Student",
+      "stack": "HTML5, CSS3, JavaScript",
+      "status": "24 labs completed",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vanliinh/cse122-2551271174"
+        },
+        {
+          "label": "Docs",
+          "url": "https://github.com/vanliinh/cse122-2551271174#readme"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/vanliinh"
+    }
+  ]
+}
