@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 62, PRs 4, Issues 0, Stars 0, Repos 2. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 63, PRs 4, Issues 0, Stars 0, Repos 2. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — JavaScript 55%, CSS 23%, HTML 22%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 11/368d · Avg 6.3/day. Peak weekday: Tue (35). Peak month: Dec (63). Commit hour chart uses 61 public commits in Asia/Ho_Chi_Minh; peak hour 22:00 with 21 (36% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 11/368d · Avg 6.4/day. Peak weekday: Tue (35). Peak month: Dec (64). Commit hour chart uses 63 public commits in Asia/Ho_Chi_Minh; peak hour 22:00 with 21 (35% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 69 (Dec 21, 2025 – Dec 23, 2026). Current streak 2d (Dec 22 – Dec 23, 2026). Longest streak 2d (Nov 24 – Nov 25, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 70 (Dec 21, 2025 – Dec 23, 2026). Current streak 2d (Dec 22 – Dec 23, 2026). Longest streak 2d (Nov 24 – Nov 25, 2026)"></picture>
 </p>
 
 <p align="center">
