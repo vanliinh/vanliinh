@@ -23,8 +23,6 @@ export function nameGrid(name,p) {
   const cols = Math.max(29,letters.length*6+1), step = Math.floor(816/cols);
   const left = 830 - cols*step/2, top = 198 - 7*step/2;
   const start = (cols-(letters.length*6-1))/2;
-  let seed = 246;
-  const random = () => ((seed = (Math.imul(seed,1664525)+1013904223)>>>0)/2**32);
   let graph = '', lit = '', mask = '';
   for (let x=0; x<cols; x++) {
     let column = '', lights = '';
@@ -32,10 +30,11 @@ export function nameGrid(name,p) {
     for (let y=0; y<7; y++) {
       const a = left+x*step, b = top+y*step, size = step - (step>22 ? 4 : 3);
       const active = letter && index%6<5 && (font[letter][y] & (16>>(index%6)));
-      const roll = random();
-      column += square(a,b,size,p.cells[roll<.68?0:roll<.93?1:2],step*.13);
-      mask += square(a,b,size,'white',step*.13);
-      if (active) lights += square(a,b,size,'inherit',step*.13);
+      column += square(a,b,size,p.cells[0],step*.13);
+      if (active) {
+        mask += square(a,b,size,'white',step*.13);
+        lights += square(a,b,size,'inherit',step*.13);
+      }
     }
     graph += motion(column,.012*x,'rise');
     if (lights) lit += motion(lights,.34+x/cols*1.14);
