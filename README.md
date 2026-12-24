@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — c20f696 cse122-2551271174 / main — docs: cap nhat README bo sung danh sach ex25-ex30 va Bootstrap 6 (23 Dec 2026 21:08 GMT+7). 23e6b55 cse122-2551271174 / main — feat(ex29): cap nhat trang index.html (23 Dec 2026 21:03 GMT+7). 7279f55 cse122-2551271174 / main — feat(ex28): cap nhat trang index.html (23 Dec 2026 21:03 GMT+7). fd9e2fa cse122-2551271174 / main — feat(ex30): cap nhat trang index.html (23 Dec 2026 21:03 GMT+7). 7ced77a cse122-2551271174 / main — feat(ex27): cap nhat trang index.html (23 Dec 2026 21:03 GMT+7). dfd5d83 cse122-2551271174 / main — feat(ex26): cap nhat trang index.html (23 Dec 2026 21:03 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 1915d71 cse122-2551271174 / main — assets(ex28): them anh dia danh cho carousel (24 Dec 2026 13:19 GMT+7). 1d55b17 cse122-2551271174 / main — style(ex28): them CSS chieu cao anh carousel va container (24 Dec 2026 13:19 GMT+7). 5677eef cse122-2551271174 / main — style(ex29): them CSS tuy chinh bang du lieu sinh vien (24 Dec 2026 13:19 GMT+7). 5a01067 cse122-2551271174 / main — style(ex30): them CSS sidebar 230px va thanh tien do (24 Dec 2026 13:19 GMT+7). 076b777 cse122-2551271174 / main — style(ex26): them CSS gioi han chieu rong club-card (24 Dec 2026 13:19 GMT+7). 6748b20 cse122-2551271174 / main — style(ex27): them CSS chieu cao anh card-img-top (24 Dec 2026 13:19 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 74, PRs 5, Issues 0, Stars 0, Repos 2. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 83, PRs 5, Issues 0, Stars 0, Repos 2. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — JavaScript 49%, HTML 30%, CSS 21%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 11/369d · Avg 7.5/day. Peak weekday: Wed (37). Peak month: Dec (76). Commit hour chart uses 74 public commits in Asia/Ho_Chi_Minh; peak hour 22:00 with 21 (39% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 12/369d · Avg 7.6/day. Peak weekday: Wed (37). Peak month: Dec (85). Commit hour chart uses 83 public commits in Asia/Ho_Chi_Minh; peak hour 13:00 with 26 (35% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 82 (Dec 21, 2025 – Dec 24, 2026). Current streak 2d (Dec 22 – Dec 23, 2026). Longest streak 2d (Nov 24 – Nov 25, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 91 (Dec 21, 2025 – Dec 24, 2026). Current streak 3d (Dec 22 – Dec 24, 2026). Longest streak 3d (Dec 22 – Dec 24, 2026)"></picture>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vanliinh/cse122-2551271174"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="99%" src="profile/cards/project-1-light.svg" alt="cse122-2551271174 (WEB LABS) — 24 hands-on HTML5, CSS3 &amp; vanilla JavaScript exercises covering layouts, DOM, and interactive UI. Role: Author &amp; Student. Stack: HTML5, CSS3, JavaScript. Status: 24 labs completed. Stars: 0, pushed 2026-12-23."></picture></a><br>
+  <a href="https://github.com/vanliinh/cse122-2551271174"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img align="top" width="99%" src="profile/cards/project-1-light.svg" alt="cse122-2551271174 (WEB LABS) — 24 hands-on HTML5, CSS3 &amp; vanilla JavaScript exercises covering layouts, DOM, and interactive UI. Role: Author &amp; Student. Stack: HTML5, CSS3, JavaScript. Status: 24 labs completed. Stars: 0, pushed 2026-12-24."></picture></a><br>
   <a href="https://github.com/vanliinh/cse122-2551271174"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-1-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-1-action-1-light.svg" alt="cse122-2551271174 — GitHub"></picture></a><a href="https://github.com/vanliinh/cse122-2551271174#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-action-2-dark.svg"><img align="top" width="49.5%" src="profile/cards/project-1-action-2-light.svg" alt="cse122-2551271174 — Docs"></picture></a>
 </p>
 
