@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — b930f3f dev-webpentest.forbeginer-project / main — feat(v4.2): add left TOC sidebars to Roadmap &amp; Labs, fix Terminal aut… (27 Dec 2026 11:28 GMT+7). 3ff8920 dev-webpentest.forbeginer-project / main — feat(v4.1): clarify lab target facts, align gray code annotations rig… (27 Dec 2026 00:59 GMT+7). bca5da2 dev-webpentest.forbeginer-project / main — feat(v4): refined dark-glow theme, reference font scale, scroll revea… (27 Dec 2026 00:49 GMT+7). 4ad1108 dev-webpentest.forbeginer-project / main — feat(v3): adopt Be Vietnam Pro font, brighter cyber blue theme with 0… (27 Dec 2026 00:27 GMT+7). 48c45c5 dev-webpentest.forbeginer-project / main — feat(v2): overhaul Cyber Academy UI, row-based Roadmap &amp; Labs lists, … (26 Dec 2026 23:58 GMT+7). 9346490 dev-webpentest.forbeginer-project / main — feat(m6): complete Cheatsheet hub, Profile &amp; Badges, Supabase Auth/Sy… (26 Dec 2026 23:20 GMT+7)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — e95e2da dev-webpentest.forbeginer-project / main — fix(schema): add schema/table grants and allow SQL Editor role updates (27 Dec 2026 16:48 GMT+7). 63a80b7 dev-webpentest.forbeginer-project / main — feat: support username sign-in for Supabase registered accounts (27 Dec 2026 16:12 GMT+7). daf6909 dev-webpentest.forbeginer-project / main — fix: guard Supabase client initialization against malformed env URLs (27 Dec 2026 15:23 GMT+7). b43b816 dev-webpentest.forbeginer-project / main — feat(v5.6): support DB-backed Supabase admin role and seed honeypot_a… (27 Dec 2026 13:22 GMT+7). a69b1fd dev-webpentest.forbeginer-project / main — feat(v5.5): use realistic gmail accounts &amp; passwords in honeypot with… (27 Dec 2026 13:17 GMT+7). 6f086cd dev-webpentest.forbeginer-project / main — feat(v5.4): add env-backed owner admin APIs, DB role protection, and … (27 Dec 2026 13:14 GMT+7)"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 107, PRs 5, Issues 0, Stars 0, Repos 3. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — TypeScript 65%, JavaScript 17%, HTML 10%, CSS 8%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 117, PRs 5, Issues 0, Stars 0, Repos 3. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Repository bytes · own public repos, excluding forks — TypeScript 70%, JavaScript 14%, HTML 9%, CSS 6%, PLpgSQL 1%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 15/365d · Avg 7.7/day. Peak weekday: Wed (37). Peak month: Dec (110). Commit hour chart uses 107 public commits in Asia/Ho_Chi_Minh; peak hour 13:00 with 26 (38% between 19:00 and 01:59)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/rhythm-dark.svg"><img width="100%" src="profile/cards/rhythm-light.svg" alt="Coding rhythm — Active 15/365d · Avg 8.4/day. Peak weekday: Wed (37). Peak month: Dec (120). Commit hour chart uses 117 public commits in Asia/Ho_Chi_Minh; peak hour 13:00 with 30 (35% between 19:00 and 01:59)."></picture>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 116 (Dec 28, 2025 – Dec 27, 2026). Current streak 6d (Dec 22 – Dec 27, 2026). Longest streak 6d (Dec 22 – Dec 27, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 126 (Dec 28, 2025 – Dec 27, 2026). Current streak 6d (Dec 22 – Dec 27, 2026). Longest streak 6d (Dec 22 – Dec 27, 2026)"></picture>
 </p>
 
 <p align="center">
